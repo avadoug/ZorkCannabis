@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vortex County: Orange County 1996</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main class="shell" aria-label="Vortex County game">
+    <section class="terminal" aria-live="polite">
+      <header class="titlebar">
+        <div>
+          <p class="kicker">BBS NODE 714-555-VRTX</p>
+          <h1>Vortex County: Orange County 1996</h1>
+          <p class="subtitle">Also booting: The Beeper, the Bong, and the Vortex / Orange County Kush Quest '96 / ZORK: The Resin Cut</p>
+        </div>
+        <div class="lights" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </header>
+
+      <section id="gameLog" class="game-log" tabindex="0" aria-label="Game log"></section>
+
+      <form id="commandForm" class="command-line" autocomplete="off">
+        <label for="commandInput">&gt;</label>
+        <input id="commandInput" name="commandInput" type="text" spellcheck="false" autofocus
+          aria-label="Type a command" placeholder="type LOOK, HELP, GO TACO, TALK ORACLE, READ ZINE...">
+        <button type="submit">Enter</button>
+      </form>
+
+      <nav class="quick-actions" aria-label="Common commands">
+        <button data-command="look">Look</button>
+        <button data-command="inventory">Inventory</button>
+        <button data-command="talk">Talk</button>
+        <button data-command="travel">Travel</button>
+        <button data-command="use">Use</button>
+        <button data-command="help">Help</button>
+      </nav>
+    </section>
+
+    <aside class="sidebar" aria-label="Status panel">
+      <div class="panel">
+        <h2>Status</h2>
+        <dl>
+          <dt>Location</dt>
+          <dd id="sideLocation">Orange Plaza</dd>
+          <dt>Reputation</dt>
+          <dd id="sideReputation">0</dd>
+          <dt>Cred Tokens</dt>
+          <dd id="sideCred">0</dd>
+          <dt>Vibe</dt>
+          <dd id="sideVibe">7</dd>
+          <dt>Objective</dt>
+          <dd id="sideObjective">Find the signal behind the hype.</dd>
+        </dl>
+      </div>
+
+      <div class="panel">
+        <h2>Inventory</h2>
+        <ul id="sideInventory" class="mini-list"></ul>
+      </div>
+
+      <div class="panel">
+        <h2>Scene Notes</h2>
+        <ul id="sideNotes" class="mini-list"></ul>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
